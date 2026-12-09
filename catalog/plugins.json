@@ -31,9 +31,9 @@
     },
     {
       "name": "thoth-mem",
-      "version": "0.8.2",
+      "version": "0.9.0",
       "repository": "https://github.com/EremesNG/thoth-mem.git",
-      "ref": "v0.8.2",
+      "ref": "v0.9.0",
       "path": "plugin",
       "description": "SQLite-first persistent memory, bounded recovery, and compaction-safe lifecycle for coding sessions.",
       "author": {
